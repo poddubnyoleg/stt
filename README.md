@@ -35,7 +35,7 @@ The menu bar icon shows the state: … starting, 🎤 ready, 🔴 recording, ⏳
 
 `keyterms.txt` holds one term per line and is read on every dictation, so an edit applies to the next one. Put there the names a recognizer cannot guess. Keep it at 100 terms or under: past that, ElevenLabs bills every request as at least 20 s of audio.
 
-On my three test recordings the dictionary cut word errors from 5–7% to 3–4%. The recordings use terms from it, so that is the gain on speech with listed terms. The API answers in about 2 s for a 10 s recording.
+On my three test recordings the dictionary cut word errors from 5–8% to 3–4%. The recordings use terms from it, so that is the gain on speech with listed terms. The API answers in about 2 s for a 10 s recording.
 
 ## Start at login
 

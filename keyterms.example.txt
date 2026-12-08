@@ -1,0 +1,24 @@
+# Copy this file to keyterms.txt and replace the terms with your own.
+#
+# dictate.py gives these to Scribe as `keyterms`: names and identifiers it should recognise and spell this way.
+# One per line; read on every dictation, so an edit applies to the next one without a restart.
+#
+# What belongs here: a name you say that a recognizer cannot guess (a project, a product, a model, an acronym).
+# What does not: ordinary words, and loanwords you decline as Russian (ресерч, скилл, промпт, фича).
+# A term comes out the way it is spelled here, so spell it the way you want it written.
+# API limits: 50 characters and 5 words a term, none of < > { } [ ] \ ; dictate.py skips a line that breaks them.
+# Keep it at 100 or under: past 100 every request is billed as at least 20 s of audio.
+
+# AI models and tools
+Claude Code
+Anthropic
+ChatGPT
+ElevenLabs
+Scribe
+LLM
+MCP
+
+# Infrastructure
+BigQuery
+dbt
+Cloudflare

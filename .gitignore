@@ -1,0 +1,14 @@
+# Everything is ignored except the files listed below, so your key (.env), your
+# dictionary (keyterms.txt) and kept recordings (failed/) cannot be committed by accident.
+/*
+!/.gitignore
+!/.python-version
+!/.env.example
+!/README.md
+!/dictate.py
+!/keyterms.example.txt
+!/pyproject.toml
+!/uv.lock
+!/scripts/
+/scripts/*
+!/scripts/stt-dictate.command
